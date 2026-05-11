@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "kaynak": "DEFRA 2024, IPCC AR6, Türkiye Ulusal Sera Gazı Envanteri 2023, IEA",
+    "birim": "kg CO2e / faaliyet birimi"
+  },
+  "elektrik": {
+    "TR_grid_2024": { "deger": 0.442, "birim": "kg CO2e / kWh", "kaynak": "TEİAŞ 2023" },
+    "TR_yesil_sertifikali": { "deger": 0.0, "birim": "kg CO2e / kWh", "kaynak": "I-REC" },
+    "TR_karma": { "deger": 0.265, "birim": "kg CO2e / kWh", "kaynak": "Hesaplama" }
+  },
+  "sabit_yanma": {
+    "dogalgaz": { "deger": 2.04, "birim": "kg CO2e / m3", "kaynak": "DEFRA 2024" },
+    "fuel_oil": { "deger": 3.15, "birim": "kg CO2e / L", "kaynak": "DEFRA 2024" },
+    "lpg": { "deger": 1.52, "birim": "kg CO2e / kg", "kaynak": "DEFRA 2024" },
+    "komur_linyit": { "deger": 2.45, "birim": "kg CO2e / kg", "kaynak": "IPCC AR6" },
+    "biokutle": { "deger": 0.0, "birim": "kg CO2e / kg", "kaynak": "Biyojenik" }
+  },
+  "hareketli_yanma": {
+    "dizel": { "deger": 2.68, "birim": "kg CO2e / L", "kaynak": "DEFRA 2024" },
+    "benzin": { "deger": 2.31, "birim": "kg CO2e / L", "kaynak": "DEFRA 2024" },
+    "lpg_otomotiv": { "deger": 1.52, "birim": "kg CO2e / kg", "kaynak": "DEFRA 2024" }
+  },
+  "sogutucu_GWP": {
+    "R-134a": 1430,
+    "R-410A": 2088,
+    "R-22": 1810,
+    "R-404A": 3922,
+    "R-32": 675,
+    "Diger": 2000
+  },
+  "satin_alinan_enerji": {
+    "buhar_GJ": { "deger": 73.0, "birim": "kg CO2e / GJ", "kaynak": "DEFRA 2024" },
+    "isi_GJ": { "deger": 65.0, "birim": "kg CO2e / GJ", "kaynak": "DEFRA 2024" },
+    "sogutma_GJ": { "deger": 45.0, "birim": "kg CO2e / GJ", "kaynak": "DEFRA 2024" }
+  },
+  "lojistik": {
+    "kamyon_ton_km": { "deger": 0.062, "birim": "kg CO2e / ton-km", "kaynak": "DEFRA 2024" },
+    "gemi_ton_km": { "deger": 0.014, "birim": "kg CO2e / ton-km", "kaynak": "DEFRA 2024" },
+    "tren_ton_km": { "deger": 0.022, "birim": "kg CO2e / ton-km", "kaynak": "DEFRA 2024" },
+    "hava_ton_km": { "deger": 0.602, "birim": "kg CO2e / ton-km", "kaynak": "DEFRA 2024" }
+  },
+  "is_seyahati": {
+    "araba_km": { "deger": 0.171, "birim": "kg CO2e / km" },
+    "ucak_kisa_km": { "deger": 0.158, "birim": "kg CO2e / km" },
+    "ucak_uzun_km": { "deger": 0.193, "birim": "kg CO2e / km" },
+    "tren_km": { "deger": 0.035, "birim": "kg CO2e / km" }
+  },
+  "calisan_ulasimi_km": { "deger": 0.143, "birim": "kg CO2e / km" },
+  "atik_bertaraf": {
+    "duzenli_depolama_ton": { "deger": 467, "birim": "kg CO2e / ton" },
+    "yakma_ton": { "deger": 1100, "birim": "kg CO2e / ton" },
+    "geri_kazanim_ton": { "deger": 21, "birim": "kg CO2e / ton" },
+    "kompost_ton": { "deger": 90, "birim": "kg CO2e / ton" },
+    "tehlikeli_ton": { "deger": 850, "birim": "kg CO2e / ton" }
+  },
+  "harcama_bazli": {
+    "ortalama_TRY": { "deger": 0.0003, "birim": "ton CO2e / TRY", "kaynak": "Tahmini" }
+  },
+  "urun_kullanim": {
+    "ortalama_kWh_yil": { "deger": 0.442, "birim": "kg CO2e / kWh" }
+  }
+}

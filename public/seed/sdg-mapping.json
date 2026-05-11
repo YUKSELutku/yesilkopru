@@ -1,0 +1,41 @@
+{
+  "sdg": [
+    { "no": 1, "ad": "Yoksulluğa Son", "renk": "#E5243B", "ikon": "🏚️" },
+    { "no": 2, "ad": "Açlığa Son", "renk": "#DDA63A", "ikon": "🌾" },
+    { "no": 3, "ad": "Sağlıklı Bireyler", "renk": "#4C9F38", "ikon": "❤️" },
+    { "no": 4, "ad": "Nitelikli Eğitim", "renk": "#C5192D", "ikon": "📚" },
+    { "no": 5, "ad": "Toplumsal Cinsiyet Eşitliği", "renk": "#FF3A21", "ikon": "♀️" },
+    { "no": 6, "ad": "Temiz Su ve Sanitasyon", "renk": "#26BDE2", "ikon": "💧" },
+    { "no": 7, "ad": "Erişilebilir ve Temiz Enerji", "renk": "#FCC30B", "ikon": "⚡" },
+    { "no": 8, "ad": "İnsana Yakışır İş", "renk": "#A21942", "ikon": "💼" },
+    { "no": 9, "ad": "Sanayi, Yenilik, Altyapı", "renk": "#FD6925", "ikon": "🏗️" },
+    { "no": 10, "ad": "Eşitsizliklerin Azaltılması", "renk": "#DD1367", "ikon": "⚖️" },
+    { "no": 11, "ad": "Sürdürülebilir Şehir", "renk": "#FD9D24", "ikon": "🏙️" },
+    { "no": 12, "ad": "Sorumlu Üretim ve Tüketim", "renk": "#BF8B2E", "ikon": "♻️" },
+    { "no": 13, "ad": "İklim Eylemi", "renk": "#3F7E44", "ikon": "🌍" },
+    { "no": 14, "ad": "Sudaki Yaşam", "renk": "#0A97D9", "ikon": "🐟" },
+    { "no": 15, "ad": "Karasal Yaşam", "renk": "#56C02B", "ikon": "🌲" },
+    { "no": 16, "ad": "Barış, Adalet, Güçlü Kurumlar", "renk": "#00689D", "ikon": "🕊️" },
+    { "no": 17, "ad": "Hedefler için Ortaklıklar", "renk": "#19486A", "ikon": "🤝" }
+  ],
+  "bina_skm_haritasi": {
+    "uretim_geleneksel": [9, 12],
+    "uretim_temiz": [9, 12],
+    "depo": [9],
+    "gunes": [7, 13],
+    "ruzgar": [7, 13],
+    "biokutle": [7, 12, 13],
+    "atik_geri": [12],
+    "simbiyoz_isi": [9, 12],
+    "arge": [9],
+    "egitim": [4, 8],
+    "yesil_alan": [15],
+    "su_aritma": [6, 12],
+    "yagmur": [6],
+    "elektrikli": [7, 11, 13],
+    "caycilik": [8],
+    "kosgeb": [17],
+    "bahce": [2, 12],
+    "pil": [7, 9]
+  }
+}

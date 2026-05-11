@@ -1,0 +1,96 @@
+{
+  "senaryolar": [
+    {
+      "id": "senaryo_1",
+      "ad": "Manisa Tekstil Vakası",
+      "kisa": "AB ihracatın CBAM kapsamına girdi. 30 turda emisyonu yarıya indir.",
+      "uzun": "200 çalışanlı bir tekstil firmasısın. AB'ye ihracat yapıyorsun ve Karbon Sınır Düzenleme Mekanizması (CBAM) kapsamına girdin. 30 turda emisyonunu yarıya indirmen, kârını koruman gerekiyor. Mevcut üretim hatların yüksek emisyonlu.",
+      "baslangic_butce": 3000,
+      "baslangic_binalar": [
+        { "tip": "uretim_geleneksel", "x": 3, "y": 3 },
+        { "tip": "uretim_geleneksel", "x": 5, "y": 3 },
+        { "tip": "uretim_geleneksel", "x": 7, "y": 3 }
+      ],
+      "hedef_tur": 30,
+      "hedefler": {
+        "emisyon_max": 40,
+        "kar_min": 5000,
+        "memnuniyet_min": 40
+      },
+      "rozet": {
+        "id": "cbam_hazir",
+        "ad": "CBAM'a Hazır Firma",
+        "ikon": "🛡️",
+        "aciklama": "AB CBAM mekanizmasına uygun emisyon yönetimi başardın."
+      },
+      "ogretici_kavramlar": ["CBAM", "Scope 2", "Yenilenebilir Enerji", "Endüstriyel Simbiyoz", "Temiz Üretim"]
+    },
+    {
+      "id": "senaryo_2",
+      "ad": "Gıda Sektörü Atık Yönetimi",
+      "kisa": "Organik atık yönetimini %80 geri kazanıma çıkar.",
+      "uzun": "Bir gıda fabrikasısın. Organik atıkların büyük bir sorun. Düzenli depolamadan kaynaklanan emisyonlar yüksek. 30 turda atık geri kazanım oranını %80'e çıkarmalısın.",
+      "baslangic_butce": 2800,
+      "baslangic_binalar": [
+        { "tip": "uretim_geleneksel", "x": 4, "y": 4 },
+        { "tip": "uretim_geleneksel", "x": 6, "y": 4 },
+        { "tip": "depo", "x": 4, "y": 6 },
+        { "tip": "depo", "x": 6, "y": 6 }
+      ],
+      "hedef_tur": 30,
+      "hedefler": {
+        "atik_geri_min": 4,
+        "biokutle_min": 2,
+        "emisyon_max": 50
+      },
+      "rozet": {
+        "id": "donusum_sampiyonu",
+        "ad": "Döngüsel Ekonomi Şampiyonu",
+        "ikon": "♻️",
+        "aciklama": "Atıkları kaynak olarak yeniden değerlendirme başarısı."
+      },
+      "ogretici_kavramlar": ["Döngüsel Ekonomi", "Biyokütle Enerjisi", "Atık Hiyerarşisi", "Kompost"]
+    },
+    {
+      "id": "senaryo_3",
+      "ad": "Endüstri 5.0 Geçişi",
+      "kisa": "İnsan merkezli, sürdürülebilir Endüstri 5.0 fabrikası yarat.",
+      "uzun": "Geleneksel fabrikanı, insanı merkezine alan, sürdürülebilir ve dirençli Endüstri 5.0 işletmesine dönüştürmelisin. Çalışan memnuniyeti, düşük emisyon ve yüksek inovasyon bir arada hedeflerin.",
+      "baslangic_butce": 4500,
+      "baslangic_binalar": [
+        { "tip": "uretim_geleneksel", "x": 2, "y": 2 },
+        { "tip": "uretim_geleneksel", "x": 4, "y": 2 }
+      ],
+      "hedef_tur": 30,
+      "hedefler": {
+        "memnuniyet_min": 80,
+        "emisyon_max": 30,
+        "arge_egitim_min": 3
+      },
+      "rozet": {
+        "id": "endustri_5_lideri",
+        "ad": "Endüstri 5.0 Lideri",
+        "ikon": "🌟",
+        "aciklama": "İnsan-merkezli sürdürülebilir üretim mükemmellik."
+      },
+      "ogretici_kavramlar": ["Endüstri 5.0", "İnsan Merkezli Üretim", "Sürdürülebilir İnovasyon", "Çalışan Refahı"]
+    }
+  ],
+  "olaylar": [
+    { "id": "ev_001", "olasilik": 0.10, "min_tur": 3, "baslik": "Karbon Vergisi Yürürlükte!", "aciklama": "Her ton emisyon için ek 20₺ vergi getirildi.", "etki": { "tur_ek_maliyet_emisyon_basina": 20 }, "ogrendin": "Karbon vergileri (CBAM gibi) emisyon yoğun firmaları doğrudan etkiler." },
+    { "id": "ev_002", "olasilik": 0.10, "min_tur": 5, "baslik": "AB CBAM İhracat Zorunluluğu", "aciklama": "Emisyon raporun olmadan AB'ye satış yapamazsın. Kâr -%20.", "etki": { "tur_kar_carpan": 0.8 }, "ogrendin": "CBAM kapsamındaki sektörler artık zorunlu olarak emisyon raporu beyan ediyor." },
+    { "id": "ev_003", "olasilik": 0.08, "min_tur": 1, "baslik": "Hammadde Fiyat Artışı", "aciklama": "Geleneksel üretim kârı -%30 bu tur.", "etki": { "tur_geleneksel_kar_carpan": 0.7 }, "ogrendin": "Geleneksel üretimde dış kaynak bağımlılığı, fiyat dalgalanmalarına karşı kırılgan kılar." },
+    { "id": "ev_004", "olasilik": 0.10, "min_tur": 2, "baslik": "Yenilenebilir Teşvik!", "aciklama": "Hükümet güneş/rüzgar yatırımlarının %30'unu iade ediyor.", "etki": { "tek_seferlik_iade_yuzde": 30, "iade_kategori": "enerji" }, "ogrendin": "Hükümet teşvikleri yeşil yatırımı hızlandırır. YEKDEM Türkiye'nin örnek mekanizması." },
+    { "id": "ev_005", "olasilik": 0.10, "min_tur": 3, "baslik": "OSB Simbiyoz Programı", "aciklama": "Atık ısı paylaşımı yapan binalar +50₺ teşvik.", "etki": { "simbiyoz_bonus": 50 }, "ogrendin": "OSB ölçeğinde simbiyoz, ulusal endüstri stratejilerinin parçasıdır." },
+    { "id": "ev_006", "olasilik": 0.10, "min_tur": 4, "baslik": "Sıcak Hava Dalgası", "aciklama": "Enerji talebi %20 fazla bu tur.", "etki": { "tur_enerji_carpan": 1.2 }, "ogrendin": "İklim değişikliği fiziksel riskleri operasyonel maliyetleri artırıyor." },
+    { "id": "ev_007", "olasilik": 0.08, "min_tur": 5, "baslik": "Çalışan Memnuniyeti Düşük", "aciklama": "Memnuniyet < 40 ise üretim -%40.", "etki": { "memnuniyet_kontrol": 40, "ceza_kar_carpan": 0.6 }, "ogrendin": "Sosyal sürdürülebilirlik = ekonomik sürdürülebilirlik. ESG'nin S bileşeni." },
+    { "id": "ev_008", "olasilik": 0.08, "min_tur": 6, "baslik": "Yeşil Yatırımcı Geldi!", "aciklama": "Yeşil bina sayın 5+ ise +500₺ bonus.", "etki": { "yesil_bonus": 500, "min_yesil": 5 }, "ogrendin": "ESG yatırımı 2024'te küresel 35 trilyon $ büyüklüğe ulaştı." },
+    { "id": "ev_009", "olasilik": 0.08, "min_tur": 5, "baslik": "Sıkı Çevre Denetimi", "aciklama": "Emisyon > 80 ise -300₺ ceza.", "etki": { "emisyon_kontrol": 80, "ceza": 300 }, "ogrendin": "ÇED ve emisyon sınırları uyumsuzlukta yüksek mali yaptırım getirir." },
+    { "id": "ev_010", "olasilik": 0.10, "min_tur": 3, "baslik": "Geri Dönüşüm Pazarı Patladı", "aciklama": "Atık geri kazanım kârı %50 artar bu tur.", "etki": { "tur_atik_kar_carpan": 1.5 }, "ogrendin": "İkincil hammadde pazarı, döngüsel ekonominin omurgasıdır." },
+    { "id": "ev_011", "olasilik": 0.08, "min_tur": 2, "baslik": "Solar Verim Düşüklüğü", "aciklama": "Bu tur güneş enerjisi -%30.", "etki": { "tur_gunes_carpan": 0.7 }, "ogrendin": "Yenilenebilirlerin kesintililiği depolama (pil) ile dengelenebilir." },
+    { "id": "ev_012", "olasilik": 0.08, "min_tur": 4, "baslik": "Üniversite İşbirliği", "aciklama": "Eğitim merkezin varsa +200₺ devlet hibesi.", "etki": { "bina_kontrol": "egitim", "bonus": 200 }, "ogrendin": "Üniversite-sanayi işbirliği, AB Yatay Hibe programlarının ana hedefidir." },
+    { "id": "ev_013", "olasilik": 0.08, "min_tur": 5, "baslik": "Sel Baskını!", "aciklama": "Yağmur suyu hasadın varsa kayıp yok, yoksa -100₺.", "etki": { "bina_kontrol": "yagmur", "yoksa_ceza": 100 }, "ogrendin": "İklim adaptasyon önlemleri fiziksel risk maliyetini azaltır." },
+    { "id": "ev_014", "olasilik": 0.10, "min_tur": 6, "baslik": "Medya Sürdürülebilirlik Övgüsü", "aciklama": "Yeşil alanın 3+ ise +150₺ marka değeri.", "etki": { "bina_sayisi_kontrol": "yesil_alan", "min": 3, "bonus": 150 }, "ogrendin": "Yeşil pazarlama tüketici tercihinde Z kuşağı için %75 belirleyici." },
+    { "id": "ev_015", "olasilik": 0.08, "min_tur": 4, "baslik": "Tedarikçi Sürdürülebilirlik Talebi", "aciklama": "Danışmanın yoksa kontrat kaybı -200₺.", "etki": { "bina_kontrol": "kosgeb", "yoksa_ceza": 200 }, "ogrendin": "CSRD (AB Sürdürülebilirlik Raporlama Direktifi) tedarik zincirinin tamamını kapsar." }
+  ]
+}

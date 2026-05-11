@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "kaynak": "Türkiye Sanayi Sürdürülebilirlik Raporu 2023 (sentetik veri, gerçekçi tahminler)",
+    "birim": "ton CO2e"
+  },
+  "sektorler": {
+    "Tekstil": {
+      "tCO2ePerCalisan": 11.5,
+      "tCO2ePerMilyonTRY": 145,
+      "tCO2ePerUretim": { "deger": 6.8, "birim": "ton ürün" },
+      "TR_ortalama": 1850,
+      "AB_ortalama": 1320,
+      "scope_dagilim": { "scope1": 25, "scope2": 45, "scope3": 30 }
+    },
+    "Gıda": {
+      "tCO2ePerCalisan": 8.2,
+      "tCO2ePerMilyonTRY": 95,
+      "tCO2ePerUretim": { "deger": 1.2, "birim": "ton ürün" },
+      "TR_ortalama": 1450,
+      "AB_ortalama": 980,
+      "scope_dagilim": { "scope1": 30, "scope2": 35, "scope3": 35 }
+    },
+    "Makine": {
+      "tCO2ePerCalisan": 9.8,
+      "tCO2ePerMilyonTRY": 88,
+      "tCO2ePerUretim": { "deger": 4.5, "birim": "ton ürün" },
+      "TR_ortalama": 1700,
+      "AB_ortalama": 1180,
+      "scope_dagilim": { "scope1": 20, "scope2": 50, "scope3": 30 }
+    },
+    "Kimya": {
+      "tCO2ePerCalisan": 24.5,
+      "tCO2ePerMilyonTRY": 210,
+      "tCO2ePerUretim": { "deger": 2.1, "birim": "ton ürün" },
+      "TR_ortalama": 4250,
+      "AB_ortalama": 2940,
+      "scope_dagilim": { "scope1": 45, "scope2": 35, "scope3": 20 }
+    },
+    "Metal": {
+      "tCO2ePerCalisan": 32.7,
+      "tCO2ePerMilyonTRY": 260,
+      "tCO2ePerUretim": { "deger": 1.9, "birim": "ton ürün" },
+      "TR_ortalama": 6850,
+      "AB_ortalama": 4720,
+      "scope_dagilim": { "scope1": 55, "scope2": 30, "scope3": 15 }
+    },
+    "Cam-Seramik": {
+      "tCO2ePerCalisan": 18.2,
+      "tCO2ePerMilyonTRY": 175,
+      "tCO2ePerUretim": { "deger": 0.85, "birim": "ton ürün" },
+      "TR_ortalama": 2850,
+      "AB_ortalama": 1980,
+      "scope_dagilim": { "scope1": 50, "scope2": 30, "scope3": 20 }
+    },
+    "Otomotiv": {
+      "tCO2ePerCalisan": 14.6,
+      "tCO2ePerMilyonTRY": 105,
+      "tCO2ePerUretim": { "deger": 2.4, "birim": "araç" },
+      "TR_ortalama": 3450,
+      "AB_ortalama": 2380,
+      "scope_dagilim": { "scope1": 20, "scope2": 35, "scope3": 45 }
+    },
+    "Mobilya": {
+      "tCO2ePerCalisan": 6.8,
+      "tCO2ePerMilyonTRY": 72,
+      "tCO2ePerUretim": { "deger": 0.45, "birim": "adet" },
+      "TR_ortalama": 950,
+      "AB_ortalama": 720,
+      "scope_dagilim": { "scope1": 25, "scope2": 40, "scope3": 35 }
+    },
+    "Diğer": {
+      "tCO2ePerCalisan": 10.0,
+      "tCO2ePerMilyonTRY": 100,
+      "tCO2ePerUretim": { "deger": 1.5, "birim": "birim" },
+      "TR_ortalama": 1500,
+      "AB_ortalama": 1050,
+      "scope_dagilim": { "scope1": 30, "scope2": 40, "scope3": 30 }
+    }
+  },
+  "TR_sanayi_ortalama": 2240,
+  "AB_sanayi_ortalama": 1530,
+  "net_sifir_hedefi_TR_yili": 2053,
+  "net_sifir_hedefi_AB_yili": 2050
+}
