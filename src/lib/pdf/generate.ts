@@ -18,6 +18,28 @@ export async function generateReportPDF(reportId: string, baseUrl: string): Prom
     const url = `${baseUrl}/rapor-onizleme/${reportId}`;
     await page.goto(url, { waitUntil: "networkidle0", timeout: 60000 });
 
+    // Dev mode overlay, hot-reload indicator, sonner toast container vb. PDF'e sızmasın
+    await page.addStyleTag({
+      content: `
+        nextjs-portal,
+        [data-nextjs-toast],
+        [data-nextjs-dialog-overlay],
+        [data-nextjs-dialog],
+        [data-nextjs-build-watcher],
+        [data-nextjs-error-indicator],
+        #__next-build-watcher,
+        .nextjs-toast-errors-parent,
+        [data-sonner-toaster] { display: none !important; visibility: hidden !important; }
+      `,
+    });
+
+    // Inject script as last resort: remove via DOM
+    await page.evaluate(() => {
+      document.querySelectorAll(
+        "nextjs-portal, [data-nextjs-toast], [data-nextjs-build-watcher], #__next-build-watcher, [data-sonner-toaster]",
+      ).forEach((el) => el.remove());
+    });
+
     const pdfData = await page.pdf({
       format: "A4",
       printBackground: true,
